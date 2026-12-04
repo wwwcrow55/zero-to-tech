@@ -1,0 +1,13 @@
+import { animate, stagger } from "https://cdn.jsdelivr.net/npm/animejs@4/+esm";
+export function () {
+  var btn = document.querySelector(".primary-button");
+  var scoreEl = document.querySelector("[data-score]");
+  if (!btn || !scoreEl) return;
+
+  btn.addEventListener("click", function () {
+    animate(scoreEl, {
+      innerHTML: scrambleText({ chars: "0-9" }),
+      duration: 1500,
+    });
+  });
+}
