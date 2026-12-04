@@ -1,5 +1,6 @@
-import { animate, stagger } from "https://cdn.jsdelivr.net/npm/animejs@4/+esm";
-export function () {
+import { animate, scrambleText } from "https://cdn.jsdelivr.net/npm/animejs@4/+esm";
+
+export function initScoreAnim() {
   var btn = document.querySelector(".primary-button");
   var scoreEl = document.querySelector("[data-score]");
   if (!btn || !scoreEl) return;
