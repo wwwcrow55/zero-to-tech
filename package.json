@@ -1,0 +1,29 @@
+{
+  "name": "zero-to-rech",
+  "version": "1.0.0",
+  "description": "> 这是 **零到全栈 · 模块 4.1：现代前端第一步——模块化** 的配套代码—— > 网站**模块化改造之前**的起点版本。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wwwcrow55/zero-to-tech.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wwwcrow55/zero-to-tech/issues"
+  },
+  "homepage": "https://github.com/wwwcrow55/zero-to-tech#readme",
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "animejs": "^5.0.1"
+  }
+}
