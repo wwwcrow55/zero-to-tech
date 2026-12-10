@@ -1,7 +1,9 @@
-(function () {
+import { animate, scrambleText } from "https://cdn.jsdelivr.net/npm/animejs@4/+esm";
+
+export function initScoreAnim() {
   var btn = document.querySelector(".primary-button");
   var scoreEl = document.querySelector("[data-score]");
-  if (!btn || !scoreEl) return;
+  if (!btn || !scoreEl) return; // 个人主页没这俩元素
 
   btn.addEventListener("click", function () {
     var target = 0.86;
@@ -16,4 +18,4 @@
       if (frame >= frames) clearInterval(interval);
     }, 50);
   });
-})();
+}
